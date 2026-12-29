@@ -4,7 +4,7 @@ Six agent skills for geospatial and Earth-system work, on top of the shared rese
 
 It is for data that sit on the Earth's surface or in its atmosphere: a climate or ocean study, a remote-sensing analysis, a land-use or geochemistry paper. The field layer is thin and this README says so below; what is missing is named rather than padded.
 
-The six field skills are vendored from public repositories, unchanged, with their upstream commits in `CREDITS.md`. The lifecycle skills are the shared pipeline at core commit `6bd840f` (6bd840fde447b20462e405770abaa3dce3d43a3a).
+The six field skills are vendored from public repositories, unchanged, with their upstream commits in `CREDITS.md`. The lifecycle skills are the shared pipeline at core commit `c739830` (c739830af0f44ce207617595c071aff4bb3f505c).
 
 ## Start
 
