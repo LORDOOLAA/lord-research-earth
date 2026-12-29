@@ -32,7 +32,7 @@ Then follow the route it prints. If you already have a research question, ideati
 |---|---|
 | `geomaster` | Supports geospatial research workflows for remote sensing, vector and raster GIS, spatial statistics, terrain and network analysis, and machine learning for Earth observation. |
 | `geopandas` | Guidance and local audit tools for Python workflows that directly use GeoPandas GeoSeries, GeoDataFrame, spatial operations, or vector-data I/O. |
-| `geospatial-data-qc` | Quality-check raster, vector, point, terrain, remote-sensing, and other geospatial datasets and pipelines for CRS, datum, units, grid alignment, resolution, temporal consistency, geometry validity, coverage, nodata, spatial ... |
+| `geospatial-data-qc` | Checks a geospatial dataset before analysis: coordinate reference system, datum, units, grid alignment, nodata and geometry validity. |
 | `marine-carbonate-chemistry` | Solves seawater carbonate chemistry with PyCO2SYS for chemical oceanography, ocean acidification, and marine carbon-cycle research. |
 | `openpiv` | Performs Particle Image Velocimetry (PIV) analysis with OpenPIV. |
 | `simpy` | Builds, inspects, tests, and analyzes bounded process-based discrete-event simulations with SimPy. |
